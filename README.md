@@ -25,6 +25,8 @@ Estagiário de Gestão de Produtos na **Real Grana**, responsável pelo desenvol
 
 ### 🧪 Projetos pessoais
 
+- **[PokeIdle MultiDeck](https://github.com/pguilhermek/pokeidle-multideck)** — app desktop (Tauri 2 + Rust) para Windows e Linux que roda até 4 contas do pokeidle.io em uma janela só, cada uma com sessão isolada. Painel único de XP/h, lucro/h e suprimentos, comparação de hunts, alertas na área de trabalho e no Discord, stand-by automático das contas fora da tela e atualização dentro do app. Só lê o que já aparece na tela, sem automatizar o jogo. Instaladores `.exe`, `.deb` e `.rpm` publicados via GitHub Actions depois de testados em Windows, Debian, Ubuntu e Fedora. <sub>dez/2026</sub>
+- **Multistream Connect** — plugin em C++ para o OBS Studio (Windows) que transmite para Twitch, YouTube, Kick e TikTok ao mesmo tempo a partir de um único OBS, com saída vertical 1080x1920 em canvas e encoder próprios. Inclui chat unificado de Twitch e Kick em dock e como fonte de overlay. Build com CMake e instalador Windows gerado no GitHub Actions. <sub>dez/2026</sub>
 - **[Kontador](https://github.com/pguilhermek/kontador)** — bot de finanças pessoais no Telegram. TypeScript sobre Supabase Edge Functions e Postgres, lê conta e cartão via Pluggy (Open Finance) e envia relatório diário com pg_cron, a custo zero. 18 comandos, 194 testes unitários e consultas em linguagem natural com Gemini e function calling, em que o modelo só escolhe a consulta e o Postgres calcula.
 - **Krawlly** — assistente de voz para desktop (Tauri + Next.js) com Gemini Live em tempo real e function calling para busca na web. Protótipo funcional concluído.
 
@@ -48,6 +50,9 @@ Estagiário de Gestão de Produtos na **Real Grana**, responsável pelo desenvol
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Deno](https://img.shields.io/badge/Deno-000000?style=flat-square&logo=deno&logoColor=white)
 ![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
